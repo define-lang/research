@@ -17,7 +17,7 @@ git_override(
 # Define's overrides must also be declared by its consumers.
 git_override(
     module_name = "aspect_rules_py",
-    commit = "b7f1f0abbe9a89930cbe4327854322df51323d12",
+    commit = "a8f8c47a19920b5285883e7fc5c1785d7a32dccd",
     remote = "https://github.com/aspect-build/rules_py.git",
 )
 
