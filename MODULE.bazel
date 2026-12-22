@@ -33,7 +33,7 @@ git_override(
 
 git_override(
     module_name = "re2",
-    commit = "197dd6371d61a92f460955c09a9ea13fef3c2da4",
+    commit = "7bec73f23d8327944b0a8126de7d13d9d04a2d02",
     remote = "https://github.com/define-lang/define.git",
     strip_prefix = "vendored/re2",
 )
